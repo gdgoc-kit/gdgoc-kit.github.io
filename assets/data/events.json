@@ -11,11 +11,12 @@
         "seekingSponsor": true
     },
     {
-        "title": "DevFest2026",
+        "title": "DevFest 2026 @金沢工業大学",
         "start": "2026-12-06T10:20:00+09:00",
+        "end": "2026-12-06T18:00:00+09:00",
         "venue": "金沢工業大学",
-        "excerpt": "Google関連のDevFest2026を金沢工業大学で開催予定です。",
-        "href": "",
+        "excerpt": "「AIと学ぶ、AIと創る」をテーマに、Google Cloudの佐藤一憲さんによるキーノート、AIエージェントの評価・改善を学ぶワークショップ、学生・社会人によるライトニングトークを開催します。初心者も歓迎の参加無料イベントです。",
+        "href": "https://gdsckit.connpass.com/event/406336/",
         "seekingSponsor": true
     },
     {
@@ -23,7 +24,7 @@
         "start": "2026-11-21T13:15:00+09:00",
         "end": "2026-11-21T16:45:00+09:00",
         "venue": "野々市市中央公民館 3階研修室",
-        "excerpt": "Go言語で構築されたゲームのバックエンドAPIを書き換えながら、Goのハンズオン体験とゲーム攻略を目指すハンズオンイベントです。Biwako.goとの共催。",
+        "excerpt": "Biwako.goとの共催で、Go言語によるAPI開発とゲーム攻略を組み合わせたハンズオンを開催しました。Goで書かれたゲームのバックエンドAPIを書き換え、LTやAPI・Docker・DBの解説を交えながら「Gopherスレイヤー」の攻略に挑戦する内容です。",
         "href": "https://gdsckit.connpass.com/event/411143/"
     },
     {
@@ -31,7 +32,7 @@
         "start": "2026-11-02T18:15:00+09:00",
         "end": "2026-11-02T20:10:00+09:00",
         "venue": "金沢工業大学 23号館コミュニケーションスタジオ",
-        "excerpt": "プログラミング初心者向けに、環境構築不要のクラウドハンズオンを通じてGo言語の基礎を学べるイベントです。クイズ形式での学習と実践的なコーディング体験が含まれます。",
+        "excerpt": "Go言語を初めて学ぶ金沢工業大学の学生向け勉強会です。クイズ形式で基本を学んだあと、環境構築不要のハンズオンで実際にコードを書き、Goの基礎を体験しました。",
         "href": "https://gdsckit.connpass.com/event/405699/"
     },
     {
@@ -39,7 +40,7 @@
         "start": "2026-10-11T13:00:00+09:00",
         "end": "2026-10-11T15:00:00+09:00",
         "venue": "金沢工業大学 7号館",
-        "excerpt": "Go言語の基本をクイズ形式と実習を通じて学ぶ、初心者向けのプログラミング勉強会です。",
+        "excerpt": "Go言語の基本を一緒に学び、実際にコードを書きながら理解を深める初心者向け勉強会です。金沢工業大学7号館で開催しました。",
         "href": "https://gdg.community.dev/events/details/google-gdg-on-campus-kanazawa-institute-of-technology-ishikawa-japan-presents-chu-xin-zhe-xiang-kegoyan-yu-mian-qiang-hui/"
     },
     {
