@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- EDIT: イベント名（タブのタイトルやブックマーク、SNSシェア時に表示される） -->
+    <title>イベント名を入れる | GDGoC KIT</title>
+
+    <!-- EDIT: 検索結果やSNSシェア時に表示される説明文（120字程度が目安） -->
+    <meta name="description" content="2026年4月21日に開催した「イベント名」のイベントレポートです。当日のセッション内容や参加者の様子をまとめています。">
+
+    <!-- EDIT: 検索されたいキーワードをカンマ区切りで（例: イベント名、開催日、登壇者名など） -->
+    <meta name="keywords" content="GDGoC KIT, GDG on Campus, 金沢工業大学, イベントレポート, イベント名を入れる">
+
+    <!-- OGP: X（旧Twitter）やSlackなどでシェアされたときの表示。EDIT箇所は上のdescription/titleと揃えるとよい -->
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:site_name" content="GDGoC KIT">
+    <meta property="og:title" content="イベント名を入れる | GDGoC KIT">
+    <meta property="og:description" content="2026年4月21日に開催した「イベント名」のイベントレポートです。当日のセッション内容や参加者の様子をまとめています。">
+    <!-- EDIT: 公開後のURLと、アイキャッチ画像の絶対URLに差し替える -->
+    <meta property="og:url" content="https://kit-gdgoc.github.io/report/20260421.html">
+    <meta property="og:image" content="https://kit-gdgoc.github.io/assets/images/20260421/hero.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@kit_gdsc">
+
+    <!--
+  ============================================================
+  GDGoC KIT イベントレポート テンプレート
+  ============================================================
+  使い方:
+  1. このファイルを report/YYYYMMDD.html としてコピーする
+     （YYYYMMDD はイベントの実施日）
+  2. <!-- EDIT: ... --> のコメントがある箇所を書き換える
+    （<title>・description・keywords・OGPタグも含む。検索結果やSNSシェア時の
+        見え方に関わるので、コピー直後にまとめて書き換えておくとよい）
+        3. セッションのブロックは <div class="session"> ごとコピーして増減させる
+            （4色が自動で順番にまわるので、色は気にせず追加してOK）
+            ・画像を入れる場合は <figure>
+                <div class="img-placeholder">[画像]</div>...
+            </figure> を
+            見出しの下・本文の上に置く（実画像ができたらimg-placeholderを<img>に差し替える）
+            ・connpassなどの紹介文をそのまま引用したい場合は <blockquote> と
+                <p class="attribution">を使う（SESSION 02の例を参照）
+                    ・ハンズオンなど内容が長いセッションは
+                <h4> で小見出しを区切ると読みやすい
+                    （HANDS-ONの例を参照）
+                    4. 画像は assets/images/YYYYMMDD/ に置いて、相対パスで参照する
+                    5. 「関連リンク」に、参加者・登壇者が書いたnote/ブログ/SNS投稿へのリンクを追加する
+                    （無ければ <ul class="related-links"> の中身を空にしてセクションごと削除してもよい）
+                        6. セクション（h2）を増減した場合は、ヒーロー直下の <nav class="toc"> の
+                            リンクも合わせて増減する（href="#セクションのid" を一致させる）
+                            7. 書き終えたら report/index.html にカードを追加する
+                            8. 「本イベントについて」の運営欄に、イベントオーナー・運営メンバーの氏名を記載する
+                            （人数が多い場合はイベントオーナーのみでもよい）
+
+                            スタイルは共通CSS（assets/css/）を読み込んでいるので、
+                            このファイル自体は編集しなくてもデザインが崩れない。
+                            デザインを変えたいときは assets/css/base.css（全ページ共通）
+                            または assets/css/report.css（レポートページ専用）を編集する。
+                            ============================================================
+                            -->
+
+                            <link rel="preconnect" href="https://fonts.googleapis.com">
+                            <link
+                                href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700;900&family=Roboto+Mono:wght@400;500&display=swap"
+                                rel="stylesheet">
+                            <link rel="stylesheet" href="../assets/css/base.css">
+                            <link rel="stylesheet" href="../assets/css/report.css">
+</head>
+
+<body>
+    <div class="wrap">
+
+        <!-- チャプターバー：GDGoC KIT のブランドロゴ画像（クリックでレポート一覧へ） -->
+        <!-- EDIT: assets/images/branding/ に画像を配置したら、下のsrcを実際のファイル名に差し替える -->
+        <div class="chapter-bar">
+            <a class="logo-link" href="index.html" aria-label="レポート一覧へ戻る">
+                <img class="logo" src="../assets/images/branding/logo.png" alt="GDGoC KIT">
+            </a>
+        </div>
+
+        <header class="hero">
+            <p class="eyebrow">EVENT REPORT</p>
+
+            <!-- EDIT: イベント名 -->
+            <h1>イベント名</h1>
+
+            <!-- EDIT: 実施日・公開日・参加人数・執筆者名を書き換える -->
+            <div class="sub-meta">
+                <span>実施日: 2026年4月21日</span>
+                <span>公開日: 2026年4月27日</span>
+                <span>現地参加者数: 30名以上</span>
+                <span>執筆: 氏名</span>
+            </div>
+
+            <!-- EDIT: アイキャッチ画像。無ければこのfigureごと削除してよい -->
+            <figure>
+                <img src="../assets/images/20260421/hero.jpg" alt="イベントの様子">
+                <figcaption>キャプションを入れる ©GDGoC KIT</figcaption>
+            </figure>
+        </header>
+
+        <!-- 目次：各セクションへのアンカーリンク。スクロールで現在地がハイライトされる -->
+        <!-- EDIT: セクションを増減した場合はここのリンクも合わせて増減する -->
+        <nav class="toc" aria-label="目次">
+            <a href="#intro">はじめに</a>
+            <a href="#sessions">セッション</a>
+            <a href="#closing">おまけ</a>
+            <a href="#related">関連リンク</a>
+            <a href="#event-info">本イベントについて</a>
+        </nav>
+
+        <!-- ================= はじめに ================= -->
+        <section id="intro">
+            <h2>はじめに</h2>
+            <!-- EDIT: イベント概要・対象者・参加人数・connpassリンクなど -->
+            <p>
+                2026年4月21日に開催されたイベント「イベント名」のレポートです。
+                今回のイベントの対象や狙い、実施の背景などをここに書きます。
+            </p>
+            <p>
+                イベント詳細: <a href="https://connpass.com/">connpassのイベントページ（外部リンク）</a>
+            </p>
+        </section>
+
+        <!-- ================= セッション ================= -->
+        <section id="sessions">
+            <h2>セッション</h2>
+
+            <div class="sessions">
+
+                <!-- EDIT: セッションごとにこのdivをコピーして増やす（色は自動でまわる） -->
+                <!-- 画像を入れる場合は、figureをこのように見出しの下・本文の上に置く -->
+                <div class="session">
+                    <p class="session-num">SESSION 01</p>
+                    <h3>オープニング</h3>
+                    <p class="speaker">登壇者: 平田（GDGoC KIT メンバー / 金沢工業大学 情報工学学部 3年）</p>
+                    <!-- EDIT: 画像が無ければこのfigureごと削除してよい -->
+                    <figure>
+                        <div class="img-placeholder">[画像]</div>
+                        <figcaption>キャプションを入れる</figcaption>
+                    </figure>
+                    <p>
+                        セッションの内容をここに書きます。登壇資料へのリンクがあれば末尾の「登壇資料」欄にまとめて記載してください。
+                    </p>
+                </div>
+
+                <!-- 画像を入れる場合は、figureをこのように見出しの下・本文の上に置く -->
+                <div class="session">
+                    <p class="session-num">SESSION 02</p>
+                    <h3>Antigravityで始めるエージェントスウォーム開発</h3>
+                    <p class="speaker">登壇者: 佐藤 一憲 さん</p>
+                    <!-- EDIT: 画像が無ければこのfigureごと削除してよい -->
+                    <figure>
+                        <div class="img-placeholder">[画像]</div>
+                        <figcaption>キャプションを入れる</figcaption>
+                    </figure>
+                    <p>
+                        セッションの内容をここに書きます。登壇資料へのリンクがあれば末尾の「登壇資料」欄にまとめて記載してください。
+                    </p>
+                </div>
+
+                <!-- connpassなどの紹介文をそのまま引用したい場合は、blockquoteを使う -->
+                <div class="session">
+                    <p class="session-num">SESSION 03</p>
+                    <h3>レクリエーション</h3>
+                    <p class="speaker">登壇者: 氏名（金沢工業大学 ○○学部 ○年）</p>
+                    <p>
+                        レクリエーションの紹介文をここに書きます。
+                    </p>
+                    <blockquote>
+                        <p>connpassなどに書かれた紹介文をそのまま引用する場合はここに入れる。</p>
+                        <p class="attribution">connpass 内紹介ページより引用</p>
+                    </blockquote>
+                    <p>
+                        アプリを使ったビンゴ大会では、ビンゴになって喜ぶ人や、それを称える人の姿が見られ、参加者同士の交流を深める良い機会となりました。
+                    </p>
+                    <p>
+                        お題の中で特に多くの人が当てはまったのは「生成AIを使ったことがある」で、19人中16人が該当しました。生成AIが誰にとっても当たり前のツールになりつつあることを実感しました。
+                    </p>
+                    <p>
+                        次に多かったのは「今日イヤホンを持ってきた」と「Pythonを書いたことがある」で、参加者の約半数がPython経験者でした。
+                    </p>
+                </div>
+
+                <!-- ハンズオンなど内容が長いセッションは、h4で小見出しを区切ると読みやすい -->
+                <div class="session">
+                    <p class="session-num">HANDS-ON</p>
+                    <h3>セッションタイトルを入れる</h3>
+                    <p class="speaker">担当: 氏名（GDGoC KIT メンバー / 金沢工業大学 ○○学部 ○年）</p>
+                    <p>
+                        ハンズオン全体の概要をここに書きます。
+                    </p>
+
+                    <h4>小見出しを入れる</h4>
+                    <p>
+                        小見出しに対応する内容をここに書きます。手順を書く場合は改行（&lt;br&gt;）で箇条書き風にしてもよい。
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= おまけ（任意） ================= -->
+        <section id="closing">
+            <h2>おまけ</h2>
+            <div class="closing-quote">
+                <p class="quote">"Done is better than perfect."</p>
+                <p class="attribution">— Mark Zuckerberg</p>
+            </div>
+        </section>
+
+        <!-- ================= 関連リンク ================= -->
+        <section id="related">
+            <h2>関連リンク</h2>
+            <!-- EDIT: 参加者・登壇者が書いた個人のnote/ブログ/SNS投稿などをここに追加する -->
+            <ul class="related-links">
+                <li>
+                    <a href="https://note.com/xxxxx/n/xxxxxxxxxxxx" target="_blank" rel="noopener">
+                        <span class="rl-text">
+                            <span class="rl-title">参加者によるレポートタイトルを入れる</span>
+                            <span class="rl-source">note ・ 執筆者名</span>
+                        </span>
+                        <span class="rl-arrow">→</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://x.com/xxxxx/status/xxxxxxxxxxxx" target="_blank" rel="noopener">
+                        <span class="rl-text">
+                            <span class="rl-title">当日の様子をまとめたポストなど</span>
+                            <span class="rl-source">X（旧Twitter） ・ 投稿者名</span>
+                        </span>
+                        <span class="rl-arrow">→</span>
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- ================= 本イベントについて ================= -->
+        <footer class="event-info" id="event-info">
+            <h2>本イベントについて</h2>
+            <dl class="info-grid">
+                <dt>主催団体</dt>
+                <dd>GDGoC KIT / GDG on Campus Kanazawa Institute of Technology</dd>
+
+                <dt>公式X</dt>
+                <dd><a href="https://x.com/kit_gdsc">@kit_gdsc</a></dd>
+
+                <dt>公式サイト</dt>
+                <dd><a href="https://gdg.community.dev/gdg-on-campus-kanazawa-institute-of-technology-ishikawa-japan/">GDG
+                        on Campus KIT（gdg.community.dev）</a></dd>
+
+                <dt>イベント詳細</dt>
+                <dd><a href="https://connpass.com/">connpassのイベントページ（外部リンク）</a></dd>
+
+                <dt>会場</dt>
+                <dd>会場名を入れる</dd>
+
+                <!-- EDIT: イベントオーナー・運営メンバーの氏名を記載する。
+           人数が多い場合はイベントオーナーのみでもよい（メンバーの行ごと削除してOK） -->
+                <dt>運営</dt>
+                <dd>
+                    イベントオーナー: 氏名<br>
+                    運営メンバー: 氏名・氏名・氏名
+                </dd>
+
+                <dt>登壇資料</dt>
+                <dd>
+                    <!-- EDIT: 登壇資料があれば列挙する -->
+                    LT① <a href="#">Speaker Deck</a><br>
+                    LT② <a href="#">Speaker Deck</a>
+                </dd>
+            </dl>
+
+            <div class="tags">
+                <!-- EDIT: ハッシュタグを追加・削除する -->
+                <a href="https://x.com/hashtag/gdgoc" target="_blank" rel="noopener">#gdgoc</a>
+                <a href="https://x.com/hashtag/gdgockit" target="_blank" rel="noopener">#gdgoc-kit</a>
+                <a href="https://x.com/hashtag/%E9%87%91%E6%B2%A2%E5%B7%A5%E6%A5%AD%E5%A4%A7%E5%AD%A6" target="_blank"
+                    rel="noopener">#金沢工業大学</a>
+                <a href="https://x.com/hashtag/KIT" target="_blank" rel="noopener">#KIT</a>
+                <a href="https://x.com/hashtag/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88"
+                    target="_blank" rel="noopener">#イベントレポート</a>
+        </footer>
+
+    </div>
+
+    <script src="../assets/js/report.js"></script>
+</body>
+
+</html>
